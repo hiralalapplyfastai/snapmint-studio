@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pic Resize in KB — Photo & Signature Resizer Online Free | SnapMint Studio</title>
+  <meta name="description" content="Pic resize in KB & MB online free. Resize photo, passport photo, signature, and image to 20KB, 50KB, 100KB or exact dimensions in pixels instantly in your browser." />
+  <meta name="keywords" content="pic resize in kb, pic resize, pic resize 50 kb, pic resize 100 kb, photo resize in kb, signature resize in kb, passport photo resizer, image resizer kb mb" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://hiralalapplyfastai.github.io/snapmint-studio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pic Resize in KB — Free Photo & Signature Resizer | SnapMint Studio" />
+  <meta property="og:description" content="Resize pic in KB (20KB, 50KB, 100KB) & pixels instantly in your browser. Free Photo & Signature Resizer with zero server upload." />
+  <meta property="og:site_name" content="SnapMint Studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pic Resize in KB — Photo & Signature Resizer" />
+  <meta name="twitter:description" content="Free online Pic Resize in KB tool for passport photos, signatures, and exam forms." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Pic Resize in KB — Photo & Signature Resizer",
+        "alternateName": ["Pic Resize", "Photo Resize in KB", "Signature Resizer KB"],
+        "url": "https://hiralalapplyfastai.github.io/snapmint-studio/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "description": "Free online Pic Resize in KB tool to resize photos, passport photos, and signatures to 20KB, 50KB, 100KB, or exact pixel dimensions locally in your browser."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How to resize pic in KB (20KB, 50KB, 100KB) online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Upload your JPG, PNG, or WEBP image, tap a preset like 20 KB, 50 KB, or 100 KB (or enter any custom KB/MB), and click Resize & Download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does SnapMint Studio upload my photo or signature to any server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every resize operation happens 100% locally inside your browser. Your photos and signatures never leave your device."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://bauval.org" crossorigin />
+  <link rel="dns-prefetch" href="//bauval.org" />
+  <style>
+    :root {
+      --bg: #0b192c;
+      --card: #13253d;
+      --panel: #0e1d31;
+      --cyan: #22d3ee;
+      --pink: #ec4899;
+      --purple: #8b5cf6;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #253b59;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 14px; }
+    .container { max-width: 780px; margin: 0 auto; }
+
+    .header-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 15px 18px; margin-bottom: 16px;
+    }
+    .header-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; }
+    .logo-badge {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--cyan), var(--purple), var(--pink));
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .logo-badge span { width: 14px; height: 14px; border-radius: 50%; border: 2.5px solid #fff; display: block; }
+    .brand-text {
+      background: linear-gradient(90deg, #38bdf8, #c084fc, #f472b6);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .switch-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      text-decoration: none; color: #e2e8f0;
+      background: rgba(14, 29, 49, 0.95);
+      border: 1px solid #38bdf8;
+      box-shadow: 0 2px 10px rgba(34, 211, 238, 0.14);
+      transition: all 0.15s ease;
+    }
+    .switch-pill:hover {
+      background: linear-gradient(90deg, #06b6d4, #8b5cf6, #ec4899);
+      border-color: transparent; color: #fff;
+    }
+    .switch-pill .pill-tag {
+      font-size: 10px; text-transform: uppercase; letter-spacing: 0.4px;
+      padding: 2px 6px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18); color: #7dd3fc;
+    }
+    .switch-pill:hover .pill-tag { background: rgba(255,255,255,0.2); color: #fff; }
+
+    .nav-links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; align-items: center; }
+    .nav-links a, .nav-links button.nav-btn {
+      color: #cbd5e1; text-decoration: none; font-weight: 500;
+      background: none; border: 0; padding: 0; font-size: 12.5px; cursor: pointer;
+    }
+    .nav-links a:hover, .nav-links button.nav-btn:hover { color: #38bdf8; }
+
+    .wrap {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 20px; margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 6px; font-size: 22px;
+      background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    p.sub { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
+    .drop {
+      border: 2px dashed #334e73; border-radius: 14px; padding: 24px 16px;
+      text-align: center; background: rgba(14, 29, 49, 0.75); margin-bottom: 14px; cursor: pointer;
+    }
+    .drop.drag { border-color: var(--cyan); background: rgba(34, 211, 238, 0.08); }
+    button {
+      background: linear-gradient(90deg, #06b6d4, #8b5cf6, #ec4899);
+      color: #fff; border: 0; border-radius: 10px; padding: 11px 18px;
+      font-weight: 600; cursor: pointer; font-size: 14px;
+    }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    button.secondary { background: #192f4d; border: 1px solid var(--border); }
+    .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .presets button {
+      padding: 8px 13px; font-size: 12px; background: #162b47; border: 1px solid var(--border);
+      transition: all 0.15s ease;
+    }
+    .presets button.active {
+      background: linear-gradient(90deg, #06b6d4, #8b5cf6, #ec4899);
+      border-color: #f472b6; color: #fff; box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.35);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }
+    input, select {
+      width: 100%; padding: 9px 10px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 14px;
+    }
+
+    .preview-box {
+      display: none; margin-bottom: 14px; padding: 10px 12px;
+      border-radius: 11px; background: var(--panel); border: 1px solid var(--border);
+      align-items: center; gap: 12px;
+    }
+    .preview-box img {
+      width: 52px; height: 52px; border-radius: 7px;
+      border: 1px solid var(--border); background: #fff; object-fit: cover; flex-shrink: 0;
+    }
+    .preview-meta { font-size: 12.5px; line-height: 1.45; color: var(--muted); min-width: 0; }
+    .preview-name { color: #f1f5f9; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 460px; }
+
+    .status { margin-top: 14px; padding: 12px; border-radius: 10px; background: var(--panel); border: 1px solid var(--border); font-size: 13px; white-space: pre-line; text-align: center; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; }
+
+    .ai-demo-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 18px 20px; margin-bottom: 16px;
+    }
+    .ai-demo-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .ai-demo-title { font-size: 16px; font-weight: 700; color: #f1f5f9; margin: 0; }
+    .ai-pill { font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(139, 92, 246, 0.2); color: #e9d5ff; border: 1px solid rgba(192, 132, 252, 0.35); }
+    .ai-demo-desc { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; line-height: 1.55; }
+    .ai-sample-box {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; font-size: 12px; color: #cbd5e1; margin-bottom: 12px; line-height: 1.5;
+    }
+    .ai-link-btn {
+      display: inline-block; text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 9px 15px; border-radius: 10px; color: #fff;
+      background: linear-gradient(90deg, #06b6d4, #8b5cf6, #ec4899);
+    }
+
+    .info-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 20px; margin-bottom: 16px;
+      font-size: 13px; color: var(--muted); line-height: 1.65;
+    }
+    .info-card h2 {
+      font-size: 16px; color: #f1f5f9; margin: 18px 0 8px;
+      padding-bottom: 5px; border-bottom: 1px solid var(--border);
+    }
+    .info-card h2:first-child { margin-top: 0; }
+    .guide-table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 12.5px; }
+    .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    .guide-table th { background: var(--panel); color: #e2e8f0; }
+    details.faq-item {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+    }
+    details.faq-item summary { cursor: pointer; font-weight: 600; color: #e2e8f0; }
+    details.faq-item p { margin: 8px 0 0; color: var(--muted); }
+
+    footer.site-footer {
+      text-align: center; font-size: 12px; color: var(--muted);
+      padding: 14px 12px 18px; line-height: 1.8;
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      margin-bottom: 12px;
+    }
+    footer.site-footer a, .footer-link-btn { color: #38bdf8; }
+
+    .legal-modal-card {
+      background: #13253d; border: 1px solid #335078; color: #cbd5e1;
+    }
+    .legal-modal-title { color: #f1f5f9; }
+    .legal-close-btn { background: #1b3354; border: 1px solid var(--border); color: #f1f5f9; }
+    .legal-modal-body a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+
+    .modal-backdrop {
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      width: 100vw; height: 100dvh;
+      background: rgba(5, 11, 20, 0.84); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center;
+      padding: 16px; z-index: 99999; overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      position: relative; margin: auto;
+      width: 100%; max-width: 360px; background: #13253d; border: 1px solid #335078;
+      border-radius: 16px; padding: 16px; box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .modal-title { font-size: 16px; font-weight: 700; color: #f1f5f9; }
+    .close-x { background: #1b3354; border: 1px solid var(--border); padding: 6px 10px; border-radius: 8px; font-size: 13px; }
+    .ad-slot {
+      margin: 10px auto; width: 300px; height: 250px; max-width: 100%;
+      border-radius: 10px; border: 1px solid var(--border);
+      background: #0b192c; display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .dl-now {
+      display: block; width: 100%; text-align: center;
+      background: linear-gradient(90deg, #06b6d4, #8b5cf6, #ec4899);
+      color: #fff; text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 10px; font-size: 15px;
+    }
+
+    .legal-modal-backdrop {
+      position: fixed; inset: 0; width: 100vw; height: 100dvh;
+      background: rgba(2, 8, 14, 0.84); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center;
+      padding: 16px; z-index: 99998; overflow-y: auto;
+    }
+    .legal-modal-backdrop.open { display: flex; }
+    .legal-modal-card {
+      position: relative; margin: auto; width: 100%; max-width: 440px;
+      border-radius: 18px; padding: 20px; box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+      line-height: 1.65; font-size: 13.5px;
+    }
+    .legal-modal-head {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; margin-bottom: 12px;
+    }
+    .legal-modal-title { font-size: 17px; font-weight: 700; margin: 0; }
+    .legal-close-btn {
+      width: 32px; height: 32px; border-radius: 9px; padding: 0;
+      display: grid; place-items: center; font-size: 15px; line-height: 1;
+    }
+    .legal-modal-body p { margin: 0 0 10px; }
+    .legal-modal-body p:last-child { margin-bottom: 0; }
+    .footer-links-row {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 8px 14px; margin-top: 6px;
+    }
+    .footer-link-btn {
+      background: none !important; border: 0 !important; padding: 0 !important;
+      font-size: 12.5px; font-weight: 500; text-decoration: underline;
+      cursor: pointer; box-shadow: none !important;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header-card">
+      <div class="header-top">
+        <div class="brand"><div class="logo-badge"><span></span></div><span class="brand-text">SnapMint Studio</span></div>
+        <a href="https://hiralalapplyfastai.github.io/pic-to-pdf/" class="switch-pill" title="Open PDF Resize in KB & Pic to PDF">
+          <span class="pill-tag">PDF Tool</span>
+          <span>PDF Resize &amp; Pic to PDF &rarr;</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Section links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#size-guide">Size Guide</a>
+        <a href="#faqs">FAQs</a>
+        <button type="button" class="nav-btn" data-legal="about">About Us</button>
+        <button type="button" class="nav-btn" data-legal="privacy">Privacy Policy</button>
+        <button type="button" class="nav-btn" data-legal="terms">Terms &amp; Conditions</button>
+        <button type="button" class="nav-btn" data-legal="disclaimer">Disclaimer</button>
+        <button type="button" class="nav-btn" data-legal="contact">Contact &amp; Support</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <h1>Pic Resize in KB &mdash; Photo &amp; Signature Resizer</h1>
+      <p class="sub">Resize pic in KB (20 KB, 50 KB, 100 KB), passport photo, signature, or any image to exact file size &amp; pixels.</p>
+
+      <div id="dropZone" class="drop">
+        <div style="font-size:15px;font-weight:600;margin-bottom:6px;">Select Photo, Signature, or Picture</div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:12px;">Supports JPG, JPEG, PNG, WEBP</div>
+        <button type="button" id="pickBtn">Choose Image File</button>
+        <input id="fileInput" type="file" accept="image/*" style="display:none" />
+      </div>
+
+      <div class="preview-box" id="previewBox">
+        <img id="previewImg" alt="Uploaded image preview" />
+        <div class="preview-meta" id="fileInfo"></div>
+      </div>
+
+      <div class="presets" id="presetGroup">
+        <button type="button" data-w="200" data-h="230" data-size="50" data-unit="KB">Passport (200&times;230 &bull; 50 KB)</button>
+        <button type="button" data-w="140" data-h="60" data-size="20" data-unit="KB">Signature (140&times;60 &bull; 20 KB)</button>
+        <button type="button" data-w="" data-h="" data-size="20" data-unit="KB">20 KB</button>
+        <button type="button" data-w="" data-h="" data-size="50" data-unit="KB">50 KB</button>
+        <button type="button" data-w="" data-h="" data-size="100" data-unit="KB">100 KB</button>
+        <button type="button" data-w="" data-h="" data-size="250" data-unit="KB">250 KB</button>
+        <button type="button" data-w="" data-h="" data-size="1" data-unit="MB">1 MB</button>
+      </div>
+
+      <div class="grid">
+        <div>
+          <label for="widthInput">Width (px)</label>
+          <input id="widthInput" type="number" min="10" placeholder="Auto" />
+        </div>
+        <div>
+          <label for="heightInput">Height (px)</label>
+          <input id="heightInput" type="number" min="10" placeholder="Auto" />
+        </div>
+        <div>
+          <label for="targetSize">Target Size</label>
+          <input id="targetSize" type="number" min="1" step="any" placeholder="e.g. 50 or 100" />
+        </div>
+        <div>
+          <label for="sizeUnit">Unit (KB/MB)</label>
+          <select id="sizeUnit">
+            <option value="KB">KB</option>
+            <option value="MB">MB</option>
+          </select>
+        </div>
+        <div>
+          <label for="formatSelect">Output Format</label>
+          <select id="formatSelect">
+            <option value="image/jpeg" selected>JPG / JPEG</option>
+            <option value="image/webp">WEBP</option>
+            <option value="image/png">PNG</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="resizeBtn">Resize &amp; Download</button>
+        <button type="button" class="secondary" id="clearBtn">Clear</button>
+      </div>
+
+      <div class="status" id="statusBox">Select an image to begin.</div>
+    </main>
+
+    <section class="ai-demo-card" aria-label="AI Portrait Prompt Studio">
+      <div class="ai-demo-head">
+        <h2 class="ai-demo-title">AI Portrait &amp; Face-Lock Prompt Studio</h2>
+        <span class="ai-pill">AI Prompt Demo</span>
+      </div>
+      <p class="ai-demo-desc">Need ready-to-copy prompts to generate realistic studio portraits or profile photos while keeping facial identity consistent? Open LuvixAI Prompt Studio.</p>
+      <div class="ai-sample-box">
+        <strong>Demo Prompt:</strong> "Aspect ratio 3:4. Preserve the exact face, natural skin tone, hairstyle, and facial structure from the uploaded photo in clean studio lighting."
+      </div>
+      <a href="https://luvixai.github.io/pic/" target="_blank" rel="noopener noreferrer" class="ai-link-btn">Open AI Prompt Studio &rarr;</a>
+    </section>
+
+    <section class="info-card">
+      <h2 id="how-it-works">How to Resize Pic in KB</h2>
+      <p>1. Click <strong>Choose Image File</strong> or drag and drop your JPG, PNG, or WEBP photo/signature.<br>
+         2. Pick a quick preset (<strong>20 KB</strong>, <strong>50 KB</strong>, <strong>100 KB</strong>, <strong>Passport</strong>, or <strong>Signature</strong>) or enter custom pixels and target KB/MB.<br>
+         3. Click <strong>Resize &amp; Download</strong> &mdash; our on-device optimizer preserves crisp quality while keeping the file safely 1&ndash;2 KB under your portal limit.</p>
+
+      <h2 id="size-guide">Exam &amp; Form Photo / Signature Size Guide</h2>
+      <table class="guide-table">
+        <thead>
+          <tr><th>Document Type</th><th>Recommended Pixels</th><th>Typical KB Limit</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Passport Size Photo (SSC / RRB / IBPS)</td><td>200 &times; 230 px</td><td>20 KB &ndash; 50 KB</td></tr>
+          <tr><td>Signature Scan</td><td>140 &times; 60 px</td><td>10 KB &ndash; 20 KB</td></tr>
+          <tr><td>Left Thumb Impression</td><td>240 &times; 240 px</td><td>20 KB &ndash; 50 KB</td></tr>
+          <tr><td>ID Card / Marksheet Scan</td><td>Original Ratio</td><td>100 KB &ndash; 250 KB</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="faqs">Frequently Asked Questions (FAQs)</h2>
+      <details class="faq-item">
+        <summary>How can I resize a pic to 50 KB or 100 KB without losing quality?</summary>
+        <p>Select your image, tap the <strong>50 KB</strong> or <strong>100 KB</strong> button, and click <strong>Resize &amp; Download</strong>. Our adaptive compressor automatically finds the highest clarity that fits safely below your target KB.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I convert pic to PDF or resize a PDF in KB?</summary>
+        <p>Tap the <strong>PDF Resize &amp; Pic to PDF &rarr;</strong> button at the top right of the page to switch directly without searching.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Will resizing an image make the face or signature text blurry?</summary>
+        <p>Our adaptive quality search preserves maximum legibility first and only lowers quality or scale as needed to stay safely inside your target size.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are my personal photos or documents stored on any server?</summary>
+        <p>No. Every resize operation runs 100% locally inside your web browser with zero server upload and zero third-party data sharing.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does this online free tool work on both mobile phones and computers?</summary>
+        <p>Yes. SnapMint Studio works smoothly on Android, iPhone, Windows, and Mac browsers without installing any app.</p>
+      </details>
+    </section>
+
+    <footer class="site-footer">
+      <div>&copy; 2026 SnapMint Studio &bull; All Rights Reserved.</div>
+      <div class="footer-links-row">
+        <a href="https://hiralalapplyfastai.github.io/pic-to-pdf/">Pic to PDF Tool</a>
+        <button type="button" class="footer-link-btn" data-legal="about">About Us</button>
+        <button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button>
+        <button type="button" class="footer-link-btn" data-legal="terms">Terms &amp; Conditions</button>
+        <button type="button" class="footer-link-btn" data-legal="disclaimer">Disclaimer</button>
+        <button type="button" class="footer-link-btn" data-legal="contact">Contact &amp; Support</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Legal / About / Contact Popup Modal (Opens only when tapped) -->
+  <div class="legal-modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="legal-modal-card">
+      <div class="legal-modal-head">
+        <h3 class="legal-modal-title" id="legalModalTitle">About Us &mdash; SnapMint Studio</h3>
+        <button type="button" class="legal-close-btn" id="closeLegalBtn" aria-label="Close">&#10005;</button>
+      </div>
+      <div class="legal-modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Download Popup Modal -->
+  <div class="modal-backdrop" id="downloadModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">File Ready</div>
+        <button type="button" class="close-x" id="closeModalBtn">&#10005; Close</button>
+      </div>
+      <div id="modalMeta" style="font-size:13px;color:#94a3b8;"></div>
+
+      <div class="ad-slot" id="popupAdContainer">
+        <script>
+          atOptions = {
+            'key' : 'c51c179b96e05a452ca4857f9410ec32',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://bauval.org/22/c51c179b96e05a452ca4857f9410ec32"></script>
+      </div>
+
+      <a id="downloadLink" class="dl-now" download="snapmint-resized.jpg">Download Now</a>
+    </div>
+  </div>
+
+  <script>
+    const LEGAL_CONTENT = {
+      about: {
+        title: "About Us — SnapMint Studio",
+        html: `<p><strong>SnapMint Studio</strong> is an online free tool suite for converting photos into PDF documents, resizing PDF files to exact KB or MB limits, and optimizing passport photographs and signatures for online applications.</p>
+               <p>All processing runs 100% locally inside your web browser with zero server upload and zero data sharing with third parties.</p>
+               <p><strong>Official Website:</strong><br><a href="https://hiralalapplyfastai.github.io/snapmint-studio/">https://hiralalapplyfastai.github.io/snapmint-studio/</a></p>`
+      },
+      privacy: {
+        title: "Privacy Policy — SnapMint Studio",
+        html: `<p>Your privacy is protected. <strong>SnapMint Studio</strong> does not upload, store, or transmit your photos, signatures, or PDF documents to any remote server.</p>
+               <p>All image and PDF processing executes directly inside your browser memory. Advertising partners shown inside the download dialog may use standard cookies in accordance with their own privacy policies.</p>`
+      },
+      terms: {
+        title: "Terms & Conditions",
+        html: `<p>By using <strong>SnapMint Studio</strong>, you agree to use these free utilities lawfully for personal, educational, and official application form preparation.</p>
+               <p>You are responsible for verifying that resized files match the exact pixel, format, and KB/MB requirements of your target portal before final submission.</p>`
+      },
+      disclaimer: {
+        title: "Disclaimer",
+        html: `<p><strong>SnapMint Studio</strong> provides all image and PDF resizing tools on an "as-is" and "as-available" basis without warranties of any kind.</p>
+               <p>SnapMint Studio is an independent utility and is not affiliated with any government exam board, recruitment agency, or application portal.</p>`
+      },
+      contact: {
+        title: "Contact & Support",
+        html: `<p>Need help with photo resizing, signature dimensions, or PDF compression? Reach out to our support team anytime.</p>
+               <p><strong>Support Contact:</strong> <a href="mailto:getsnapmint@gmail.com">getsnapmint@gmail.com</a></p>
+               <p><strong>Official Website:</strong><br><a href="https://hiralalapplyfastai.github.io/snapmint-studio/">https://hiralalapplyfastai.github.io/snapmint-studio/</a></p>`
+      }
+    };
+
+    const legalModal = document.getElementById("legalModal");
+    const legalModalTitle = document.getElementById("legalModalTitle");
+    const legalModalBody = document.getElementById("legalModalBody");
+    const closeLegalBtn = document.getElementById("closeLegalBtn");
+
+    document.querySelectorAll("[data-legal]").forEach(el => {
+      el.addEventListener("click", () => {
+        const item = LEGAL_CONTENT[el.dataset.legal];
+        if (!item) return;
+        legalModalTitle.textContent = item.title;
+        legalModalBody.innerHTML = item.html;
+        document.body.style.overflow = "hidden";
+        legalModal.classList.add("open");
+      });
+    });
+
+    function closeLegalModal() {
+      legalModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    closeLegalBtn.addEventListener("click", closeLegalModal);
+    legalModal.addEventListener("click", (e) => { if (e.target === legalModal) closeLegalModal(); });
+
+    const fileInput = document.getElementById("fileInput");
+    const pickBtn = document.getElementById("pickBtn");
+    const dropZone = document.getElementById("dropZone");
+    const previewBox = document.getElementById("previewBox");
+    const previewImg = document.getElementById("previewImg");
+    const fileInfo = document.getElementById("fileInfo");
+    const widthInput = document.getElementById("widthInput");
+    const heightInput = document.getElementById("heightInput");
+    const targetSizeEl = document.getElementById("targetSize");
+    const sizeUnitEl = document.getElementById("sizeUnit");
+    const formatSelect = document.getElementById("formatSelect");
+    const resizeBtn = document.getElementById("resizeBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const statusBox = document.getElementById("statusBox");
+    const presetButtons = document.querySelectorAll("#presetGroup button");
+
+    const downloadModal = document.getElementById("downloadModal");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const modalMeta = document.getElementById("modalMeta");
+    const downloadLink = document.getElementById("downloadLink");
+
+    let loadedImage = null;
+    let currentObjectUrl = null;
+
+    const UNIT_KB = 1000;
+    const UNIT_MB = 1000 * 1000;
+
+    function openModalCentered() {
+      document.body.style.overflow = "hidden";
+      downloadModal.classList.add("open");
+    }
+
+    function closeModalCentered() {
+      downloadModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function syncActivePreset() {
+      const curSize = String(targetSizeEl.value || "").trim();
+      const curUnit = sizeUnitEl.value;
+      const curW = String(widthInput.value || "").trim();
+      const curH = String(heightInput.value || "").trim();
+      presetButtons.forEach(btn => {
+        const matchSize = btn.dataset.size === curSize && btn.dataset.unit === curUnit;
+        const matchDim = (btn.dataset.w || "") === curW && (btn.dataset.h || "") === curH;
+        btn.classList.toggle("active", matchSize && matchDim);
+      });
+    }
+
+    targetSizeEl.addEventListener("input", syncActivePreset);
+    sizeUnitEl.addEventListener("change", syncActivePreset);
+    widthInput.addEventListener("input", syncActivePreset);
+    heightInput.addEventListener("input", syncActivePreset);
+
+    presetButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.w !== undefined) widthInput.value = btn.dataset.w;
+        if (btn.dataset.h !== undefined) heightInput.value = btn.dataset.h;
+        targetSizeEl.value = btn.dataset.size;
+        sizeUnitEl.value = btn.dataset.unit;
+        syncActivePreset();
+      });
+    });
+
+    pickBtn.addEventListener("click", (e) => { e.stopPropagation(); fileInput.click(); });
+    dropZone.addEventListener("click", () => fileInput.click());
+    fileInput.addEventListener("change", (e) => { if (e.target.files[0]) handleFile(e.target.files[0]); });
+
+    ["dragenter", "dragover"].forEach(ev => {
+      dropZone.addEventListener(ev, (e) => { e.preventDefault(); dropZone.classList.add("drag"); });
+    });
+    ["dragleave", "drop"].forEach(ev => {
+      dropZone.addEventListener(ev, (e) => { e.preventDefault(); dropZone.classList.remove("drag"); });
+    });
+    dropZone.addEventListener("drop", (e) => { if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]); });
+
+    closeModalBtn.addEventListener("click", closeModalCentered);
+    downloadModal.addEventListener("click", (e) => { if (e.target === downloadModal) closeModalCentered(); });
+
+    clearBtn.addEventListener("click", () => {
+      loadedImage = null;
+      fileInput.value = "";
+      previewBox.style.display = "none";
+      closeModalCentered();
+      if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
+      statusBox.textContent = "Select an image to begin.";
+    });
+
+    function formatBytes(bytes) {
+      if (bytes < UNIT_KB) return bytes + " B";
+      if (bytes < UNIT_MB) return (bytes / UNIT_KB).toFixed(1) + " KB";
+      return (bytes / UNIT_MB).toFixed(2) + " MB";
+    }
+
+    function handleFile(file) {
+      if (!file.type.startsWith("image/")) {
+        statusBox.textContent = "Please select a valid image file.";
+        return;
+      }
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        loadedImage = img;
+        previewImg.src = url;
+        previewBox.style.display = "flex";
+        fileInfo.innerHTML =
+          `<div class="preview-name">${file.name}</div>` +
+          `<div>${img.naturalWidth} &times; ${img.naturalHeight} px &bull; ${formatBytes(file.size)}</div>`;
+        statusBox.textContent = "Image ready.";
+      };
+      img.src = url;
+    }
+
+    function canvasToBlob(canvas, mime, quality) {
+      return new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), mime, quality));
+    }
+
+    async function padBlobToTarget(blob, safeTargetBytes) {
+      if (blob.size >= safeTargetBytes) return blob;
+      const buf = new Uint8Array(await blob.arrayBuffer());
+      const out = new Uint8Array(safeTargetBytes);
+      out.set(buf, 0);
+      return new Blob([out], { type: blob.type });
+    }
+
+    resizeBtn.addEventListener("click", async () => {
+      if (!loadedImage) {
+        statusBox.textContent = "Please select an image first.";
+        return;
+      }
+
+      resizeBtn.disabled = true;
+      statusBox.textContent = "Processing...";
+
+      try {
+        let w = parseInt(widthInput.value, 10);
+        let h = parseInt(heightInput.value, 10);
+        const origW = loadedImage.naturalWidth;
+        const origH = loadedImage.naturalHeight;
+
+        if (w && !h) h = Math.round((origH / origW) * w);
+        else if (!w && h) w = Math.round((origW / origH) * h);
+        else if (!w && !h) { w = origW; h = origH; }
+
+        const mime = formatSelect.value;
+        const rawTarget = parseFloat(targetSizeEl.value);
+        const hasTarget = !Number.isNaN(rawTarget) && rawTarget > 0;
+        const maxBytes = hasTarget
+          ? Math.round(rawTarget * (sizeUnitEl.value === "MB" ? UNIT_MB : UNIT_KB))
+          : null;
+        const safeCeiling = maxBytes ? Math.max(2048, maxBytes - 1500) : null;
+
+        let scale = 1;
+        let finalBlob = null;
+
+        for (let attempt = 0; attempt < 6; attempt++) {
+          const cw = Math.max(10, Math.round(w * scale));
+          const ch = Math.max(10, Math.round(h * scale));
+          const canvas = document.createElement("canvas");
+          canvas.width = cw;
+          canvas.height = ch;
+          const ctx = canvas.getContext("2d");
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = "high";
+          if (mime === "image/jpeg") {
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, cw, ch);
+          }
+          ctx.drawImage(loadedImage, 0, 0, cw, ch);
+
+          if (!safeCeiling || mime === "image/png") {
+            finalBlob = await canvasToBlob(canvas, mime, 0.95);
+            break;
+          }
+
+          let low = 0.08, high = 0.98, best = null;
+          for (let i = 0; i < 9; i++) {
+            const mid = (low + high) / 2;
+            const b = await canvasToBlob(canvas, mime, mid);
+            if (b.size <= safeCeiling) {
+              best = b;
+              low = mid;
+            } else {
+              high = mid;
+            }
+          }
+
+          finalBlob = best || await canvasToBlob(canvas, mime, 0.08);
+          if (finalBlob.size <= safeCeiling) break;
+          scale *= 0.8;
+        }
+
+        if (safeCeiling && finalBlob.size < safeCeiling) {
+          finalBlob = await padBlobToTarget(finalBlob, safeCeiling);
+        }
+
+        const ext = mime === "image/png" ? "png" : mime === "image/webp" ? "webp" : "jpg";
+        if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
+        currentObjectUrl = URL.createObjectURL(finalBlob);
+
+        downloadLink.href = currentObjectUrl;
+        downloadLink.download = `snapmint-resized.${ext}`;
+        modalMeta.textContent = `Final Size: ${formatBytes(finalBlob.size)} • Format: ${ext.toUpperCase()}`;
+        statusBox.textContent = `Done • Final Size: ${formatBytes(finalBlob.size)}`;
+        openModalCentered();
+      } catch (err) {
+        statusBox.textContent = "Error: " + (err && err.message ? err.message : String(err));
+      } finally {
+        resizeBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
